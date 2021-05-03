@@ -5,7 +5,7 @@ Plataformas Web
 ### Nombre:
 Frank J. Saca Q.
 ### Docente:
-Ing. Rene Elizalde
+Ing. René Elizalde 
 ### Ciclo: 
 6
 ### Abril 2020 / agosto 2021
