@@ -52,18 +52,7 @@ También podemos realizar condiciones anidadas con los operadores como: **AND**(
 
 Al igual que SQL contamos con otros operadores como (Todos estos operadores funcionan con el comando MATCH):
 
-
-
-
-
-
-
-
-
-
-
-
-
+![Tipos de datos](https://github.com/PlataformasWeb-P-AA2021/consulta1bim-fjsaca2001/blob/main/datosNeo4j.png?raw=true)
 
 **También podemos tener restricciones**
 * De unicidad: No pueden repetirse los valores entre nodos
@@ -86,6 +75,8 @@ Al igual que SQL contamos con otros operadores como (Todos estos operadores func
 * Compuesto: Varias propiedades forman parte del índice
 
 `CREATE INDEX ON: persona (nombre, fecha)`
+
+![Ventajas/Desventajas](https://github.com/PlataformasWeb-P-AA2021/consulta1bim-fjsaca2001/blob/main/Neo4j.png?raw=true)
 
 ## Conclusiones
 1. El modelo NoSQL orientada a grafos es un cuchillo de doble filo, ya que por una parte es bueno y te ofrece ciertas características necesarias para el manejo de datos, pero en este caso Neo4j no es un lenguaje estandarizado lo que hace complicado el cambio de motor. 
